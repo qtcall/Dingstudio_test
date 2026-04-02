@@ -692,7 +692,7 @@ const Services = () => {
             subtitle: '브랜드의 첫인상, 그 이상의 가치',
             desc: '로고는 브랜드의 얼굴입니다. 우리는 브랜드의 핵심 가치를 압축하여 가장 간결하면서도 강력한 상징을 만들어냅니다. 시장 조사부터 컨셉 도출, 정교한 그래픽 작업까지 체계적인 프로세스를 거칩니다.',
             features: ['유니크한 심볼 제작', '타이포그래피 커스텀', '브랜드 가이드라인 제공', '다양한 어플리케이션 제안'],
-            image: 'https://images.unsplash.com/photo-1572044162444-ad60f128bde2?auto=format&fit=crop&q=80&w=1200'
+            image: 'https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&q=80&w=1200'
           },
           {
             title: '홈페이지 제작',
